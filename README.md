@@ -1,7 +1,8 @@
-🚀 APP-365 | Built by Riddhesh 
-A Computer Science student who believes the best way to learn is by building in public.
+🚀 APP-365 
+**One minute a day. No edits. No filters. Just you
 
-**One minute a day. No edits. No filters. Just you.**
+Local: http://localhost:3000
+Network: http://192.168.56.1:3000
 
 ## What is 365?
 365 is a minimalist app where users capture **one moment per day** for an entire year.
