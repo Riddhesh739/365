@@ -115,6 +115,7 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
+Network: http://192.168.56.1:3000
 
 ---
 
